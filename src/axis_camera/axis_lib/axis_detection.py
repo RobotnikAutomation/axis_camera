@@ -163,7 +163,7 @@ class AxisDetectionClient(object):
         label = str(raw_label or '').strip().lower().replace('-', '_').replace(' ', '_')
 
         human_labels = {
-            'human', 'person', 'pedestrian', 'people', 'man', 'woman'
+            'human', 'person', 'pedestrian', 'people', 'man', 'woman', 'face'
         }
         vehicle_labels = {
             'vehicle', 'car', 'truck', 'bus', 'van', 'motorcycle', 'motorbike', 'motor_bike', 'bike', 'bicycle'
